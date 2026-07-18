@@ -1479,49 +1479,39 @@ gap:20px;
 
 
 }
+/* Dropdown options ke text ko white karne ke liye */
+#contact select option {
+    background-color: #081018 !important; /* Aapke section ka main background color */
+    color: #FFFFFF !important;            /* Text ko white karne ke liye */
+}
 
 
 
 
+/* Update this block to include select */
 #contact input,
 #contact textarea,
-#contact select{
+#contact select { /* Yahan 'select' add kiya hai */
+    width: 100%;
+    padding: 16px 20px;
+    border-radius: 6px;
+    background: rgba(255, 255, 255, .03);
+    border: 1px solid rgba(255, 255, 255, .08);
+    color: white;
+    font-size: 15px;
+    outline: none;
+    font-family: inherit;
+    transition: .3s;
+    appearance: none; /* Default arrow ko hatane ke liye (optional) */
+}
 
-
-width:100%;
-
-
-padding:16px 20px;
-
-
-border-radius:6px;
-
-
-background:
-
-rgba(255,255,255,.03);
-
-
-border:
-
-1px solid rgba(255,255,255,.08);
-
-
-color:white;
-
-
-font-size:15px;
-
-
-outline:none;
-
-
-font-family:inherit;
-
-
-transition:.3s;
-
-
+/* Agar dropdown ke arrow ko adjust karna hai ya clean look dena hai */
+#contact select {
+    cursor: pointer;
+    background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%23FFFFFF%22%20d%3D%22M287%2069.4a17.6%2017.6%200%200%200-13-5.4H18.4c-5%200-9.3%201.8-12.9%205.4A17.6%2017.6%200%200%200%200%2082.2c0%205%201.8%209.3%205.4%2012.9l128%20127.9c3.6%203.6%207.8%205.4%2012.8%205.4s9.2-1.8%2012.8-5.4L287%2095c3.5-3.5%205.4-7.8%205.4-12.8%200-5-1.9-9.2-5.5-12.8z%22%2F%3E%3C%2Fsvg%3E");
+    background-repeat: no-repeat;
+    background-position: right 20px top 50%;
+    background-size: 10px auto;
 }
 
 
@@ -2305,4 +2295,47 @@ header{
 }
 
 
+}
+/*==================================================
+        FINAL PROFESSIONAL MOBILE OVERRIDES
+==================================================*/
+@media(max-width:768px){
+    /* Hero Section Spacing */
+    .hero { padding-top: 80px !important; }
+    .hero-content h1 { font-size: 2.2rem !important; line-height: 1.1 !important; margin-bottom: 20px !important; }
+    
+    /* Buttons ko Professional look denay ke liye */
+    .hero-buttons { 
+        flex-direction: column !important; 
+        width: 100% !important; 
+        max-width: 280px !important; 
+        gap: 15px !important; 
+    }
+    .btn-primary, .btn-secondary { 
+        width: 100% !important; 
+        padding: 14px 0 !important; 
+        text-align: center !important; 
+    }
+
+    /* Cards ki Padding kam karke clean look */
+    .card { padding: 20px !important; }
+    
+    /* Stats ko alignment dena */
+    .hero-stats { gap: 30px !important; margin-top: 20px !important; }
+    
+    /* Image Box Fix */
+    .hero-image .image-box { 
+        width: 260px !important; 
+        height: 260px !important; 
+        border-radius: 20px !important; 
+    }
+    
+    /* Container Padding (Edges se breathing space) */
+    .container { padding: 0 20px !important; }
+}
+
+/* 400px se choti screens ke liye extra compact mode */
+@media(max-width:400px){
+    .hero-content h1 { font-size: 1.8rem !important; }
+    .hero-content p { font-size: 14px !important; }
 }
