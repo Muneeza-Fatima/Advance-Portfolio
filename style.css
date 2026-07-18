@@ -2366,8 +2366,8 @@ header{
     /* Image Box Fix */
     .hero-image .image-box {
         /* Yahan se size control karein (pehle 200px tha) */
-        max-width: 280px ; 
-        height: 280px ;
+        max-width: 500px ; 
+        height: 500px ;
         margin: 0 auto ;
         overflow: hidden;
     }
