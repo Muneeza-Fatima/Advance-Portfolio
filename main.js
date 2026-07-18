@@ -152,31 +152,43 @@ if (contactForm) {
         submitBtn.textContent = 'Sending...';
         submitBtn.disabled = true;
 
-        // Form data object banayein
         const formData = new FormData(contactForm);
-        // Yahan apna Access Key daalein
-        formData.append("access_key", "YOUR_ACCESS_KEY_HERE"); 
+        formData.append("access_key", "dc677e02-40cf-4012-be9e-6df25705dba1");
 
         try {
             const response = await fetch('https://api.web3forms.com/submit', {
                 method: 'POST',
-                body: formData // Web3Forms FormData accept karta hai
+                body: formData
             });
 
             const result = await response.json();
+            const messageBox = document.getElementById("formMessage");
 
             if (result.success) {
-                alert('Message sent successfully!');
+                messageBox.className = "form-message success";
+                messageBox.textContent = "✅ Message sent successfully!";
                 contactForm.reset();
             } else {
-                throw new Error(result.message);
+                throw new Error(result.message || "Submission failed");
             }
         } catch (error) {
-            console.error('Submission Error:', error);
-            alert('Something went wrong. Please try again.');
+            console.error("Submission Error:", error);
+
+            const messageBox = document.getElementById("formMessage");
+            messageBox.className = "form-message error";
+            messageBox.textContent = "❌ Something went wrong. Please try again.";
         } finally {
             submitBtn.textContent = originalBtnText;
             submitBtn.disabled = false;
+
+            setTimeout(() => {
+                const messageBox = document.getElementById("formMessage");
+                if (messageBox) {
+                    messageBox.className = "form-message";
+                    messageBox.textContent = "";
+                }
+            }, 4000);
         }
     });
 }
+
