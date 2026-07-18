@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Front-End Developer | Luxury Portfolio</title>
+
+    <!--  GOOGLE FONTS & ICON-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+    <!--VENDOR CSS LIBRARIES -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* --- Fixed Custom Tracking Pointer Framework --- */
+        .custom-cursor {
+            width: 6px;
+            height: 6px;
+            background: #00FFA3;
+            border-radius: 50%;
+            position: fixed;
+            transform: translate(-50%, -50%);
+            pointer-events: none;
+            z-index: 10000;
+            transition: transform 0.1s ease;
+        }
+
+        .cursor-trail {
+            width: 36px;
+            height: 36px;
+            border: 1px solid rgba(0, 255, 163, 0.3);
+            border-radius: 50%;
+            position: fixed;
+            transform: translate(-50%, -50%);
+            pointer-events: none;
+            z-index: 9999;
+            top: 0;
+            left: 0;
+        }
+        
+        #typed-text {
+            color: #FFFFFF;
+            border-bottom: 2px solid #00FFA3;
+            font-weight: 600;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Ambient Setup Elements (Fixed Cursor View) -->
+    <div class="custom-cursor"></div>
+    <div class="cursor-trail"></div>
+
+    <!-- ADVANCE LOADER CONTEXT -->
+    <div class="loader" id="loadingScreen">
+        <div class="loader-circle"></div>
+    </div>
+
+    <!-- SCROLL PROGRESS BAR -->
+    <div class="progress-bar"></div>
+
+    <!-- HEADER & NAVIGATION -->
+    <header>
+        <nav class="navbar container">
+            <div class="logo">
+                My Portfolio<span>.</span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Journey</a></li>
+                <li><a href="#services">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="#contact" class="btn-nav nav-btn-magnetic">Hire Me</a>
+                <div class="menu-btn" id="menuToggle">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main id="scroll-wrapper">
+        <!-- HERO SECTION -->
+        <section class="hero" id="home">
+            <div class="gradient-orb orb1"></div>
+            <div class="gradient-orb orb2"></div>
+            <div class="grid-overlay"></div>
+            
+            <div class="container hero-wrapper">
+                <div class="hero-content" data-aos="fade-right">
+                    <span class="hero-tag"> Hi! i'm Muneeza Fatima</span>
+                    <h1>Front-End Developer</h1>
+                    <h2>I Build <span id="typed-text"></span></h2>
+                    <p>
+                        Passionate Junior Front-End Developer specialized in translating design files into responsive, clean, and interaction-driven web architectures. Skilled in HTML, CSS, JavaScript and BOOTSTRAP with a focus on performance, accessibility and user friendly experiences.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn-primary magnetic-target">View Projects</a>
+                        <a href="#contact" class="btn-secondary magnetic-target">Let's Talk</a>
+                    </div>
+                    <div class="hero-stats">
+                        <div>
+                            <h3>100%</h3>
+                            <span>Responsive Code</span>
+                        </div>
+                        <div>
+                            <h3>10+</h3>
+                            <span>Projects Completed</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-image" data-aos="fade-left" id="tiltCard">
+                    <div class="image-box">
+                        <img src="images/my-pic.jpg" alt="Developer Portrait" onerror="this.src='https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=600'">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about">
+            <div class="container about-content">
+                <div class="about-image" data-aos="fade-right">
+                    <div class="image-box">
+                        <img src="images/my-pic.jpg" alt="About Architecture" onerror="this.src='https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&q=80&w=600'">
+                    </div>
+                </div>
+                <div class="about-text" data-aos="fade-left">
+                    <span class="badge">My Trajectory</span>
+                    <h2>Building responsive websites with clean code</h2>
+                    <div class="divider"></div>
+                    <p>
+                        As a Frontend Developer, I craft responsive and high-performance web experiences using HTML5, CSS3, and JavaScript (ES6). I prioritize clean architecture, modern UI, and thoughtful UX principles to create interfaces that are visually appealing, intuitive, and optimized for real-world users. Every project is developed with attention to detail, accessibility, and responsive design to ensure a consistent experience across desktop, tablet, and mobile devices.
+                    </p>
+                    <p>
+                        API integration to fetch and manage dynamic data, making the website more interactive and functional rather than a simple static interface and version control architecture using Git and GitHub.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- LEARNING ROADMAP TIMELINE -->
+        <section id="experience">
+            <div class="container">
+                <div class="section-title" data-aos="fade-up">
+                    <span>Roadmap Journey</span>
+                    <h2>Technical Milestones</h2>
+                    <div class="divider"></div>
+                </div>
+                <div class="timeline">
+                    <div class="card hover-glow" data-aos="fade-up">
+                        <span class="badge">Phase 01</span>
+                        <h3>Interactive Front-End Development</h3>
+                        <p>Mastered layout engineering using HTML5, CSS3, responsive flexbox grid, complex Grid frameworks, structural flex configurations, media queries, and responsive text sizing ratios.</p>
+                    </div>
+                    <div class="card hover-glow" data-aos="fade-up">
+                        <span class="badge">Phase 02</span>
+                        <h3>Interactive Front-End Development</h3>
+                        <p>Built Interactive Websites using Javascript(ES6), DOM manipulation loops, array parsing algorithms, and dynamic interface states.</p>
+                    </div>
+                    <div class="card hover-glow" data-aos="fade-up">
+                        <span class="badge">Phase 03</span>
+                        <h3>Real Word Projects</h3>
+                        <p>Developed portfolio projects such as responsive business websites. API Integration and email JS powered Contact Form using git and github for version control. </p>
+                    </div>
+                    <div class="card hover-glow" data-aos="fade-up">
+                        <span class="badge">Current</span>
+                        <h3>Current-Growing as a Front-End Developer</h3>
+                        <p>Continuously Improving my JavaScript Skills, building modern web projects, and expanding my front-end development expertise, and exploring future architectural patterns.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TECHNICAL SKILLSET -->
+        <section id="services">
+            <div class="container">
+                <div class="section-title" data-aos="fade-up">
+                    <span>Expertise Stack</span>
+                    <h2>Core Skillset Spectrum</h2>
+                    <div class="divider"></div>
+                </div>
+                <div class="services-grid">
+                    <div class="card hover-glow" data-aos="fade-up">
+                        <div class="icon-box"><i class="fa-brands fa-html5"></i></div>
+                        <h3>HTML5 Structure</h3>
+                        <p>Writing clean, semantic, and structurally sound code for maximum web accessibility and cross-platform optimization.</p>
+                    </div>
+                    <div class="card hover-glow" data-aos="fade-up">
+                        <div class="icon-box"><i class="fa-brands fa-css3-alt"></i></div>
+                        <h3>Advanced CSS3 Styling</h3>
+                        <p>Custom variables, structural layout algorithms, dynamic scaling, transitions, and immersive high-fidelity user aesthetics.</p>
+                    </div>
+                    <div class="card hover-glow" data-aos="fade-up">
+                        <div class="icon-box"><i class="fa-brands fa-js"></i></div>
+                        <h3>JavaScript (ES6+) Logic</h3>
+                        <p>Asynchronous programmatic rendering, data endpoint mapping, local state execution patterns, and structural DOM adjustments.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PORFTOLIO FEATURED WORK -->
+        <section id="projects">
+            <div class="container">
+                <div class="section-title" data-aos="fade-up">
+                    <span>Showcase Collection</span>
+                    <h2>Featured Applications</h2>
+                    <div class="divider"></div>
+                </div>
+                <div class="projects-grid">
+                    
+                    <!-- PROJECT 01 -->
+                    <div class="card shine hover-glow" data-aos="fade-up">
+                        <div class="project-image-holder" style="border-radius: 8px; overflow: hidden; margin-bottom: 20px; border: 1px solid var(--border);">
+                            <img src="images/bakery.jpg" alt="Velvet & Whisk Bakery Webpage" style="width: 100%; display: block; object-fit: cover; height: auto;">
+                        </div>
+                        <div class="project-content">
+                            <h3>Velvet & Whisk | Cafe & Bakery</h3>
+                            <p> A responsive cafe and bakery website featuring menu categories, an interactive shopping cart, Email-JS-Powered order confirmation and a clean modern User Interface.</p>
+                            <div class="project-links" style="display: flex; gap: 15px; margin-top: 15px;">
+                                <a href="https://github.com/Muneeza-Fatima/Velvet-and-Whisk.git" target="_blank" class="glass-btn"><i class="fa-brands fa-github"></i> Repo</a>
+                                <a href="https://muneeza-fatima.github.io/Velvet-and-Whisk/" target="_blank" class="glass-btn" style="background: var(--primary); color: var(--bg); border-color: var(--primary);"><i class="fa-solid fa-rocket"></i> Live</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- PROJECT 02 -->
+                    <div class="card shine hover-glow" data-aos="fade-up">
+                        <div class="project-image-holder" style="border-radius: 8px; overflow: hidden; margin-bottom: 20px; border: 1px solid var(--border);">
+                            <img src="images/clinic.jpg" alt="Aura Aesthetics Clinic Hub" onerror="this.src='https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=600'" style="width: 100%; display: block; object-fit: cover; height: auto;">
+                        </div>
+                        <div class="project-content">
+                            <h3>Aura Aesthetics Clinic Hub</h3>
+                            <p>A responsive dermatology clinic website featuring service listings, doctor information, API integration and a clean user friendly interface.</p>
+                            <div class="project-links" style="display: flex; gap: 15px; margin-top: 15px;">
+                                <a href="https://github.com/Muneeza-Fatima/Aura-Clinic.git" target="_blank" class="glass-btn"><i class="fa-brands fa-github"></i> Repo</a>
+                                <a href="https://muneeza-fatima.github.io/Aura-Clinic/" target="_blank" class="glass-btn" style="background: var(--primary); color: var(--bg); border-color: var(--primary);"><i class="fa-solid fa-rocket"></i> Live</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- PROJECT 03 -->
+                    <div class="card shine hover-glow" data-aos="fade-up">
+                        <div class="project-image-holder" style="border-radius: 8px; overflow: hidden; margin-bottom: 20px; border: 1px solid var(--border);">
+                            <img src="images/restaurant.jpg" alt="Restaurant Order System" onerror="this.src='https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&q=80&w=600'" style="width: 100%; display: block; object-fit: cover; height: auto;">
+                        </div>
+                        <div class="project-content">
+                            <h3>Restaurant Order System</h3>
+                            <p>Integrated food category displays into a responsive interface with an active interactive dynamic shopping cart system layout.</p>
+                            <div class="project-links" style="display: flex; gap: 15px; margin-top: 15px;">
+                                <a href="https://github.com/Muneeza-Fatima/Restraunt-order-system.git" target="_blank" class="glass-btn"><i class="fa-brands fa-github"></i> Repo</a>
+                                <a href="https://muneeza-fatima.github.io/Restraunt-order-system/" target="_blank" class="glass-btn" style="background: var(--primary); color: var(--bg); border-color: var(--primary);"><i class="fa-solid fa-rocket"></i> Live</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT INTERACTIVE DESIGN -->
+        <section id="contact">
+            <div class="container">
+                <div class="section-title" data-aos="fade-up">
+                    <span>Collaboration Nexus</span>
+                    <h2>Initiate A Project</h2>
+                    <div class="divider"></div>
+                </div>
+                <div class="card" data-aos="fade-up">
+                    
+                        <form id="contactForm">
+
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Your Email" required>
+                        
+                        <!-- Country Select -->
+                         <select name="country" id="country" required>
+                            <option value="" disabled selected hidden>Select Your Country</option>
+                            <option value="PK">🇵🇰 Pakistan</option>
+                            <option value="US">🇺🇸 United States</option>
+                            <option value="GB">🇬🇧 United Kingdom</option>
+                            <option value="AE">🇦🇪 United Arab Emirates</option>
+                            <option value="CA">🇨🇦 Canada</option>
+                            <option value="SA">🇸🇦 Saudi Arabia</option>
+                        </select>
+
+                        <textarea rows="6" placeholder="Your vision, my execution. Share your project requirements and let's get started." required></textarea>
+                        <button class="btn-primary" type="submit">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-box">
+            <div class="logo">Front End Developer<span>.</span></div>
+            <p>© 2026 Developed by Muneeza Fatima. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanilla-tilt@1.8.1/dist/vanilla-tilt.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/bundled/lenis.min.js"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>
